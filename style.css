@@ -8,3 +8,55 @@
      padding: 0;
      box-sizing: border-box;
 }
+
+/* Webpage */
+.webpage-container {
+    border: solid 1px black;
+}
+
+/* Dashboard Sidebar */
+.dashboard-sidebar {
+    border: solid 2px blue;
+}
+
+.dashboard-sidebar > .main-logo {
+    border: dashed 1px lightblue;
+}
+
+.dashboard-sidebar > .navigation-links {
+    border: dashed 1px lightblue;
+}
+
+.dashboard-sidebar > .navigation-links {
+    border: dashed 1px lightblue;
+}
+
+/* Page Header */
+.page-header {
+    border: solid 1px coral;
+}
+
+.page-header > .global-tools {
+    border: solid 1px lightcoral;
+}
+
+.page-header > .action-bar {
+    border: solid 1px lightcoral;
+}
+
+/* Content Wrapper */
+.content-wrapper {
+    border: solid 1px green;
+}
+
+.content-wrapper > .user-projects {
+    border: solid 1px lightgreen;
+}
+
+.content-wrapper > .announcements {
+    border: solid 1px lightgreen;
+}
+
+.content-wrapper > .trending {
+    border: solid 1px lightgreen;
+}
