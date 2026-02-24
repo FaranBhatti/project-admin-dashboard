@@ -12,10 +12,22 @@
 /* Webpage */
 .webpage-container {
     border: solid 1px black;
+    width: 100vw;
+    height: 100vh;
+
+    display: grid;
+    grid-template: repeat(5, 1fr) / repeat(5, 1fr);
+    grid-template-areas: "dashboard header header header header"
+                          "dashboard content content content content"
+                          "dashboard content content content content"
+                          "dashboard content content content content"
+                          "dashboard content content content content";
 }
 
 /* Dashboard Sidebar */
 .dashboard-sidebar {
+    grid-area: sidebar;
+    
     border: solid 2px blue;
 }
 
@@ -33,6 +45,8 @@
 
 /* Page Header */
 .page-header {
+    grid-area: header;
+
     border: solid 1px coral;
 }
 
@@ -46,6 +60,8 @@
 
 /* Content Wrapper */
 .content-wrapper {
+    grid-area: content;
+
     border: solid 1px green;
 }
 
