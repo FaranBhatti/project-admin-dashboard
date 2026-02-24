@@ -1,4 +1,13 @@
+html {
+    font-size: 65.5%; /* 1rem = 10px*/
+}
 :root {
+    /* Font sizing */
+    --font-size-base: 1.6rem;
+    --font-size-h1: clamp(2.0rem, 4vw + 1rem, 2.4rem);
+    --font-size-h2: clamp(1.8rem, 2vw + 1rem, 2.0rem);
+    --font-size-nav: clamp(1.5rem, 1vw + 1rem, 1.6rem);
+    --font-size-sm: clamp(1.2rem, 1vw + 0.8rem, 1.4rem);
     /* Colors */
     --primary-blue: #007bff;
 }
@@ -9,6 +18,12 @@
      box-sizing: border-box;
 }
 
+a {
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+}
+
 /* Webpage */
 .webpage-container {
     border: solid 1px black;
@@ -17,35 +32,50 @@
 
     display: grid;
     grid-template: repeat(5, 1fr) / repeat(5, 1fr);
-    grid-template-areas: "dashboard header header header header"
-                          "dashboard content content content content"
-                          "dashboard content content content content"
-                          "dashboard content content content content"
-                          "dashboard content content content content";
+    grid-template-areas: "sidebar header header header header"
+                          "sidebar content content content content"
+                          "sidebar content content content content"
+                          "sidebar content content content content"
+                          "sidebar content content content content";
 }
 
 /* Dashboard Sidebar */
 .dashboard-sidebar {
     grid-area: sidebar;
-    
+
     border: solid 2px blue;
+    display: grid;
+    grid-template-rows: repeat(20, 1fr);
+    grid-template-areas: "logo" "logo" "." "navigation" "navigation" "navigation" "navigation" "navigation" "navigation" "."
+                         "." "setting" "setting" "setting" "." "." "." "." "." ".";
 }
 
 .dashboard-sidebar > .main-logo {
+    grid-area: logo;
+
     border: dashed 1px lightblue;
+    font-size: var(--font-size-h1);
 }
 
 .dashboard-sidebar > .navigation-links {
+    grid-area: navigation;
+
     border: dashed 1px lightblue;
+    font-size: var(--font-size-h2);
 }
 
-.dashboard-sidebar > .navigation-links {
+.dashboard-sidebar > .setting-links {
+    grid-area: setting;
+
     border: dashed 1px lightblue;
+    font-size: var(--font-size-h2);
 }
 
 /* Page Header */
 .page-header {
     grid-area: header;
+    width: auto;
+    height: auto;
 
     border: solid 1px coral;
 }
@@ -61,7 +91,9 @@
 /* Content Wrapper */
 .content-wrapper {
     grid-area: content;
-
+    width: auto;
+    height: auto;
+    
     border: solid 1px green;
 }
 
