@@ -78,10 +78,41 @@ a {
     height: auto;
 
     border: solid 1px coral;
+    display: grid;
+    grid-template-rows: 1fr 3fr;
 }
 
 .page-header > .global-tools {
     border: solid 1px lightcoral;
+
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    grid-template-areas: "search search search search search . . icons icons icons";
+}
+
+.global-tools > .search-container {
+    grid-area: search;
+
+    border: dashed 1px lightcoral;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.search-container input {
+    flex: 1;
+}
+
+.global-tools > .header-icons {
+    grid-area: icons;
+
+    border: dashed 1px lightcoral;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: var(--font-size-nav);
 }
 
 .page-header > .action-bar {
