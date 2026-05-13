@@ -117,6 +117,9 @@ a {
 
 .page-header > .action-bar {
     border: solid 1px lightcoral;
+
+    display: grid;
+    grid-template: repeat();
 }
 
 /* Content Wrapper */
